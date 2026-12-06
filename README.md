@@ -869,7 +869,7 @@ Data Analytics | SQL | Python | Analytics Engineering
 
 **GitHub:** https://github.com/Sahad66
 
-**LinkedIn:** [Your LinkedIn Profile URL]
+**LinkedIn:**(https://www.linkedin.com/in/md-shahaduzzaman/)
 
 **Project Category:** Advanced Data Analytics and Analytics Engineering Portfolio
 
